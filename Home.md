@@ -1,3 +1,3 @@
 Welcome to the hmda-pilot wiki!
 
-[GitHub Workflow](../GitHub-workflow)
+[GitHub workflow](https://github.com/cfpb/hmda-pilot/wiki/GitHub-workflow)
