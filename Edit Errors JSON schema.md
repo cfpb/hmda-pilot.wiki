@@ -1,18 +1,16 @@
 ```json
 {
     "syntactical": {
-        "identifier": {            //S100, etc
+        "identifier": {               // S100, etc
             "explanation": "...",
             "description": "...",
-            "errors": [           
-                {
-                    "properties": {
-                        "property": "value"
-                    },
-                    "loanNumber": "...",  //If applicable (LAR)
-                    "lineNumber": "..."   //If applicable (TS/HMDA File)
-                }
-            ]
+            "errors": [{
+                "properties": {
+                    "property": "value"
+                },
+                "loanNumber": "...",  // If applicable (LAR)
+                "lineNumber": "..."   // If applicable (TS/HMDA File)
+            }]
         }
     },
     "validity": {
