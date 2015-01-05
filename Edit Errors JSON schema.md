@@ -9,8 +9,8 @@
                     "properties": {
                         "property": "value"
                     },
-                    "loanNumber": "...",        //If applicable
-                    "line_number": "..."   //If applicable
+                    "loanNumber": "...",  //If applicable (LAR)
+                    "lineNumber": "..."   //If applicable (TS/HMDA File)
                 }
             ]
         }
