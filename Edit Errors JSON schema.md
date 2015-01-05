@@ -9,12 +9,10 @@
                     "properties": {
                         "property": "value"
                     },
-                    "lar_id": "...",        //If applicable
-                    "line_number": "...",   //If applicable
-                    "message": "..."
+                    "loanNumber": "...",        //If applicable
+                    "line_number": "..."   //If applicable
                 }
-            ],
-            "action": "...",        //Fix or verify
+            ]
         }
     },
     "validity": {
