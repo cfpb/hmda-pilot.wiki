@@ -2,7 +2,7 @@
 {
     "syntactical": {
         "identifier": {               // S100, etc
-            "scope": "...",           // One of hmdaFile, ts, lar
+            "scope": "...",           // One of hmda, ts, lar
             "explanation": "...",
             "description": "...",
             "errors": [{
